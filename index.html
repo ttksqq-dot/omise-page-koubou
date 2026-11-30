@@ -501,6 +501,16 @@
             .services, .pricing, .features, .process, .contact { padding: 60px 0; }
             .hero-buttons { flex-direction: column; align-items: center; }
         }
+            .legal { padding: 64px 0; background: #f7f7f5; }
+        .legal .section-description { margin-bottom: 32px; }
+        .legal-table { width: 100%; max-width: 760px; margin: 0 auto; border-collapse: collapse; background: #ffffff; font-size: 14px; }
+        .legal-table th, .legal-table td { padding: 14px 16px; border-bottom: 1px solid #e5e5e0; text-align: left; vertical-align: top; line-height: 1.7; }
+        .legal-table th { width: 32%; background: #f1f7f4; color: #0F6E56; font-weight: 600; }
+        .legal-table td { color: #2c2c2a; }
+        @media (max-width: 600px) {
+            .legal-table th, .legal-table td { display: block; width: 100%; }
+            .legal-table th { border-bottom: none; padding-bottom: 4px; }
+        }
     </style>
 </head>
 <body>
@@ -736,8 +746,30 @@
         </div>
     </section>
 
+    <section id="legal" class="legal">
+        <div class="container">
+            <p class="section-label">LEGAL</p>
+            <h2 class="section-title">特定商取引法に基づく表記</h2>
+            <p class="section-description">電話番号・運営責任者は、ご請求があった場合に遅滞なく開示いたします</p>
+            <table class="legal-table">
+                <tr><th scope="row">販売事業者名</th><td>お店ページ工房</td></tr>
+                <tr><th scope="row">運営責任者</th><td>ご請求があった場合に遅滞なく開示いたします</td></tr>
+                <tr><th scope="row">所在地</th><td>〒107-0062 東京都港区南青山3丁目1番36号 青山丸竹ビル6F</td></tr>
+                <tr><th scope="row">電話番号</th><td>ご請求があった場合に遅滞なく開示いたします</td></tr>
+                <tr><th scope="row">お問い合わせ</th><td>Instagram（<a href="https://instagram.com/website_daikou" target="_blank" rel="noopener" style="color:#0F6E56;">@website_daikou</a>）のDMで受け付けています</td></tr>
+                <tr><th scope="row">販売価格</th><td>ホームページの作り直し 30,000円（税込）。見本の作成は無料です。月額費用はかかりません</td></tr>
+                <tr><th scope="row">商品代金以外の必要料金</th><td>銀行振込の場合の振込手数料はお客様のご負担となります</td></tr>
+                <tr><th scope="row">支払方法</th><td>銀行振込、またはクレジットカード（Squareの請求書）</td></tr>
+                <tr><th scope="row">支払時期</th><td>ご依頼確定後にお送りする請求書に記載の期日までにお支払いください</td></tr>
+                <tr><th scope="row">サービス提供時期</th><td>ご依頼確定後、最短当日〜7日以内に公開します</td></tr>
+                <tr><th scope="row">キャンセル・返金</th><td>見本をご確認いただき、ご依頼が確定してから作業を開始するため、ご依頼確定後のキャンセル・返金はお受けしておりません。見本の段階でのお断りは無料です</td></tr>
+            </table>
+        </div>
+    </section>
+
     <footer>
         <div class="container">
+            <p style="margin-bottom:8px;"><a href="#legal" style="color:inherit;text-decoration:underline;">特定商取引法に基づく表記</a></p>
             <p style="margin-bottom:8px;">姉妹サービス：<a href="https://kuushitsu-staging.pages.dev/" style="color:inherit;text-decoration:underline;">空室ステージング便</a> — 空室写真に家具を配置するバーチャルステージング代行もやっています</p>
             <p>&copy; 2026 お店ページ工房. All rights reserved.</p>
         </div>
